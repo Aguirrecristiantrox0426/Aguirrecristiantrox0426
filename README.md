@@ -1,9 +1,9 @@
 <!--
 CONFIG
-FULL_NAME: Cristian camilo aguirre perdomo
-GITHUB_USER: Aguirrecristiantrox0426 
-EMAIL:cristiancamiloaguirre59@gmail.com
-CODE_ORGANIZATION: code-sena
+FULL_NAME: Cristian Camilo Aguirre Perdomo 
+GITHUB_USER: Aguirrecristiantrox0426
+EMAIL: cristiancamiloaguirre59@gmail.com
+CODE_SENA_URL: https://github.com/code-sena
 -->
 
 <h1 align="center">Cristian camilo aguirre perdomo</h1>
